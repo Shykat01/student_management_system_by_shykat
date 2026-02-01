@@ -1,0 +1,14 @@
+[
+    {
+        "student_name": "Nusrat Jahan",
+        "roll_num": 103,
+        "student_email": "nusrat@gmail.com",
+        "dept": "BBA"
+    },
+    {
+        "student_name": "Shykat",
+        "roll_num": 105,
+        "student_email": "eng.shykat@gmail.com",
+        "dept": "CSE"
+    }
+]
